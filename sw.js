@@ -1,5 +1,5 @@
 // جنيه × اليوم - offline shell for the installed app.
-const VERSION = 'gineh-7a9f479e52';
+const VERSION = 'gineh-ca3dec5a56';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 const AYAH = 'https://everyayah.com/data/Husary_64kbps/002261.mp3';
 
